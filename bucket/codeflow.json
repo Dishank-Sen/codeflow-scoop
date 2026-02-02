@@ -1,0 +1,19 @@
+{
+  "version": "0.0.1",
+  "description": "Codeflow CLI tool",
+  "homepage": "https://github.com/Dishank-Sen/CodeFlow-CLI",
+  "license": "MIT",
+
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/Dishank-Sen/CodeFlow-CLI/releases/download/v0.0.1/codeflow-windows-amd64.exe",
+      "hash": "517b6402685eef02e85ed330a04853b5da1eb9a031ceb6cf608da2da51e9a861",
+      "bin": "codeflow-windows-amd64.exe"
+    },
+    "arm64": {
+      "url": "https://github.com/Dishank-Sen/CodeFlow-CLI/releases/download/v0.0.1/codeflow-windows-arm64.exe",
+      "hash": "94dc57cba76c14ad1563dc36e535ce0b36a21101718690b295549d029ad89362",
+      "bin": "codeflow-windows-arm64.exe"
+    }
+  }
+}
